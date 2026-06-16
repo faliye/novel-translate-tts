@@ -1,0 +1,36 @@
+MIT License
+
+Copyright (c) 2026 novel-translate-tts contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+This license covers the source code in this repository only. The runtime
+dependencies this tool talks to have their own licenses, which you must respect
+separately:
+
+  - Style-Bert-VITS2 (the local TTS server): AGPL-3.0. This project only calls
+    its HTTP API; it does not bundle or link its code.
+  - The TTS voice models you load into Style-Bert-VITS2 (e.g. the JVNV corpus)
+    carry their own terms (often CC BY-SA). If you distribute synthesized audio,
+    follow the attribution / share-alike terms of the voice model you used.
+  - The LLM you run via Ollama (e.g. Qwen QwQ) carries its own model license.
+  - The text you fetch and translate may be copyrighted. Only process content
+    you have the right to use (e.g. public-domain works or your own texts).

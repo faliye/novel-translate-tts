@@ -1,0 +1,22 @@
+# ===== Secrets / credentials (never commit) =====
+.env
+*.key
+*.pem
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# ===== Runtime artifacts =====
+.cache/
+state/*.json
+out/
+logs/
+
+# ===== OS / editors =====
+.DS_Store
+*.swp

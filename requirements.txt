@@ -1,0 +1,14 @@
+# Only hard dependency: HTTP (web fetch / ollama / SBV2). Often already present
+# on a bare system via the OS "requests" package.
+requests>=2.31
+
+# Optional: enables loading a local .env file. Without it the code falls back to
+# pure environment variables (see config.py).
+python-dotenv>=1.0
+
+# Optional: only needed for the parallel "queue" TTS mode (TTS_MODE=queue),
+# which uses Redis Streams. The default "inline" TTS mode does not need it.
+redis>=5.0
+
+# Note: HTML parsing uses the standard-library html.parser, so beautifulsoup4 /
+# lxml are not required.
